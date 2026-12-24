@@ -1,1 +1,9 @@
-# pukapuka-balance
+# ぷかぷかバランス
+
+iPhoneをかたむけてボールを転がす3Dバランスゲーム。穴に落ちずに星を全部集めるとクリア。
+
+- `index.html` … ゲーム本体（このファイルだけで動きます）
+- `apple-touch-icon.png` … ホーム画面用アイコン
+- `icon-1024.png` … アイコン原寸
+
+ジャイロはHTTPSで開いたSafariで使えます。
